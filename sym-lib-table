@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "AnalogLamp")(type "KiCad")(uri "${KIPRJMOD}/AnalogLamp.kicad_sym")(options "")(descr "Pure Analog Lamp Symbols"))
+)

@@ -1,0 +1,22 @@
+# KiCad temporary & backup files
+.kicad_mcp_backups/
+.history/
+*-backups/
+*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-cache.lib
+fp-info-cache
+*.erc_report.json
+*.drc_report.json
+
+# FreeCAD temporary backup files
+*.FCBak
+*.FCStd1
+
+# OS / Python clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
